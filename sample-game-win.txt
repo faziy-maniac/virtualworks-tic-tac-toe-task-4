@@ -1,0 +1,55 @@
+Two-player example: X wins across the top row.
+
+=== Tic Tac Toe ===
+
+1. Play against the computer
+2. Two players
+Choose a mode (1 or 2): 2
+
+Square numbers go from 0 to 8. X starts.
+ 0 | 1 | 2
+---+---+---
+ 3 | 4 | 5
+---+---+---
+ 6 | 7 | 8
+
+Player X's turn.
+Choose a square (0-8): 0
+ X | 1 | 2
+---+---+---
+ 3 | 4 | 5
+---+---+---
+ 6 | 7 | 8
+
+Player O's turn.
+Choose a square (0-8): 3
+ X | 1 | 2
+---+---+---
+ O | 4 | 5
+---+---+---
+ 6 | 7 | 8
+
+Player X's turn.
+Choose a square (0-8): 1
+ X | X | 2
+---+---+---
+ O | 4 | 5
+---+---+---
+ 6 | 7 | 8
+
+Player O's turn.
+Choose a square (0-8): 4
+ X | X | 2
+---+---+---
+ O | O | 5
+---+---+---
+ 6 | 7 | 8
+
+Player X's turn.
+Choose a square (0-8): 2
+ X | X | X
+---+---+---
+ O | O | 5
+---+---+---
+ 6 | 7 | 8
+Player X wins!

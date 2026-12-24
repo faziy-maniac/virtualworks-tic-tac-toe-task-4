@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101827">
+    <meta name="description" content="Play Tic Tac Toe against the computer or a friend.">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="game.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Tic Tac Toe home"><span class="brand-mark">XO</span> TICTACTOE</a>
+        <span class="top-note">A little strategy goes a long way</span>
+      </header>
+
+      <section class="game-card" aria-labelledby="game-title">
+        <div class="eyebrow"><span class="pulse-dot"></span> CLASSIC GAME</div>
+        <h1 id="game-title">Three in a row.</h1>
+        <p class="intro">Make a line before your opponent does.</p>
+
+        <section id="welcome" class="welcome" aria-label="Choose a game mode">
+          <div class="mark-preview" aria-hidden="true"><span>X</span><i>·</i><span>O</span></div>
+          <h2>Ready for a round?</h2>
+          <p>Pick your opponent and claim the board.</p>
+          <div class="mode-actions">
+            <button id="computer-mode" class="button button-primary" type="button">Play the computer <span aria-hidden="true">↗</span></button>
+            <button id="two-player-mode" class="button button-secondary" type="button">Play with a friend</button>
+          </div>
+          <p class="how-to">You play X. The center square is 4.</p>
+        </section>
+
+        <section id="play-area" class="play-area" aria-label="Tic Tac Toe game" hidden>
+          <div class="game-meta">
+            <div><span id="mode-label">VS COMPUTER</span><span id="round-label">ROUND 1</span></div>
+            <button id="new-game" class="text-button" type="button">New game</button>
+          </div>
+          <div class="score-row" aria-label="Score">
+            <div class="player-score active" id="x-score-card"><span class="score-symbol x-symbol">X</span><span class="player-name" id="x-name">YOU</span><strong id="x-score">0</strong></div>
+            <div class="score-divider">—</div>
+            <div class="player-score" id="o-score-card"><span class="score-symbol o-symbol">O</span><span class="player-name" id="o-name">COMPUTER</span><strong id="o-score">0</strong></div>
+            <div class="draw-score"><span>DRAWS</span><strong id="draw-score">0</strong></div>
+          </div>
+          <p id="status" class="status" role="status" aria-live="polite">Your turn. Choose a square.</p>
+          <div id="board" class="board" role="group" aria-label="Game board"></div>
+          <div class="game-footer"><span><i class="legend-dot x-dot"></i> X goes first</span><span>Best of luck <span aria-hidden="true">✳</span></span></div>
+        </section>
+      </section>
+
+      <footer class="footer"><span>TIC TAC TOE</span><span>Good games, good company.</span></footer>
+    </main>
+    <script src="game-logic.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>

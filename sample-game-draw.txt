@@ -1,0 +1,8 @@
+Draw example (the final board is one of the supplied draw-test positions):
+
+ X | O | X
+---+---+---
+ X | O | O
+---+---+---
+ O | X | X
+It's a draw!

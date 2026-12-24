@@ -1,0 +1,357 @@
+{
+  "winner": [
+    {
+      "board": "XXXOO....",
+      "winner": "X"
+    },
+    {
+      "board": "OOOXX....",
+      "winner": "O"
+    },
+    {
+      "board": "OO.XXX...",
+      "winner": "X"
+    },
+    {
+      "board": "XX.OOO...",
+      "winner": "O"
+    },
+    {
+      "board": "OO....XXX",
+      "winner": "X"
+    },
+    {
+      "board": "XX....OOO",
+      "winner": "O"
+    },
+    {
+      "board": "XOOX..X..",
+      "winner": "X"
+    },
+    {
+      "board": "OXXO..O..",
+      "winner": "O"
+    },
+    {
+      "board": "OXO.X..X.",
+      "winner": "X"
+    },
+    {
+      "board": "XOX.O..O.",
+      "winner": "O"
+    },
+    {
+      "board": "OOX..X..X",
+      "winner": "X"
+    },
+    {
+      "board": "XXO..O..O",
+      "winner": "O"
+    },
+    {
+      "board": "XOO.X...X",
+      "winner": "X"
+    },
+    {
+      "board": "OXX.O...O",
+      "winner": "O"
+    },
+    {
+      "board": "OOX.X.X..",
+      "winner": "X"
+    },
+    {
+      "board": "XXO.O.O..",
+      "winner": "O"
+    },
+    {
+      "board": ".........",
+      "winner": ""
+    },
+    {
+      "board": "XO.......",
+      "winner": ""
+    },
+    {
+      "board": "XOX.O....",
+      "winner": ""
+    },
+    {
+      "board": "XX.OO....",
+      "winner": ""
+    },
+    {
+      "board": "XOXOXO...",
+      "winner": ""
+    },
+    {
+      "board": "XOXXOOOXX",
+      "winner": ""
+    }
+  ],
+  "draw": [
+    {
+      "board": "XOXXOOOXX",
+      "draw": true
+    },
+    {
+      "board": "XXOOOXXOX",
+      "draw": true
+    },
+    {
+      "board": "OXXXOOXOX",
+      "draw": true
+    },
+    {
+      "board": "XOXOXOOXO",
+      "draw": true
+    },
+    {
+      "board": "XXXOO....",
+      "draw": false
+    },
+    {
+      "board": "XOXOXOXO.",
+      "draw": false
+    },
+    {
+      "board": "XOXOXOOXX",
+      "draw": false
+    },
+    {
+      "board": ".........",
+      "draw": false
+    }
+  ],
+  "computer": [
+    {
+      "board": "OXX.O..X.",
+      "me": "O",
+      "best": [
+        8
+      ],
+      "why": "win"
+    },
+    {
+      "board": "..X.OXX.O",
+      "me": "O",
+      "best": [
+        0
+      ],
+      "why": "win"
+    },
+    {
+      "board": "...XO.OXX",
+      "me": "O",
+      "best": [
+        2
+      ],
+      "why": "win"
+    },
+    {
+      "board": "O....XXXO",
+      "me": "O",
+      "best": [
+        4
+      ],
+      "why": "win"
+    },
+    {
+      "board": "OXXXO.XO.",
+      "me": "O",
+      "best": [
+        8
+      ],
+      "why": "win"
+    },
+    {
+      "board": "..OX..OXX",
+      "me": "O",
+      "best": [
+        4
+      ],
+      "why": "win"
+    },
+    {
+      "board": "OX..X.O.X",
+      "me": "O",
+      "best": [
+        3
+      ],
+      "why": "win (it can also block, but winning comes first)"
+    },
+    {
+      "board": "XX..OO..X",
+      "me": "O",
+      "best": [
+        3
+      ],
+      "why": "win (it can also block, but winning comes first)"
+    },
+    {
+      "board": "XXOXOO..X",
+      "me": "O",
+      "best": [
+        6
+      ],
+      "why": "win (it can also block, but winning comes first)"
+    },
+    {
+      "board": "O.XX.X..O",
+      "me": "O",
+      "best": [
+        4
+      ],
+      "why": "win (it can also block, but winning comes first)"
+    },
+    {
+      "board": "OX.OXX...",
+      "me": "O",
+      "best": [
+        6
+      ],
+      "why": "win (it can also block, but winning comes first)"
+    },
+    {
+      "board": "OXXOXX.O.",
+      "me": "O",
+      "best": [
+        6
+      ],
+      "why": "win (it can also block, but winning comes first)"
+    },
+    {
+      "board": ".X..X.O..",
+      "me": "O",
+      "best": [
+        7
+      ],
+      "why": "block"
+    },
+    {
+      "board": "X..O..XOX",
+      "me": "O",
+      "best": [
+        4
+      ],
+      "why": "block"
+    },
+    {
+      "board": "X.OO.XXOX",
+      "me": "O",
+      "best": [
+        4
+      ],
+      "why": "block"
+    },
+    {
+      "board": "....X.XO.",
+      "me": "O",
+      "best": [
+        2
+      ],
+      "why": "block"
+    },
+    {
+      "board": "O..XX.XO.",
+      "me": "O",
+      "best": [
+        2,
+        5
+      ],
+      "why": "block"
+    },
+    {
+      "board": ".XX.O....",
+      "me": "O",
+      "best": [
+        0
+      ],
+      "why": "block"
+    },
+    {
+      "board": ".X.......",
+      "me": "O",
+      "best": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "why": "any free square"
+    },
+    {
+      "board": "......X..",
+      "me": "O",
+      "best": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "why": "any free square"
+    },
+    {
+      "board": "......XOX",
+      "me": "O",
+      "best": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "why": "any free square"
+    },
+    {
+      "board": ".X..O...X",
+      "me": "O",
+      "best": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "why": "any free square"
+    },
+    {
+      "board": "..O.X.X..",
+      "me": "O",
+      "best": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        8
+      ],
+      "why": "any free square"
+    },
+    {
+      "board": "..X......",
+      "me": "O",
+      "best": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "why": "any free square"
+    }
+  ]
+}
